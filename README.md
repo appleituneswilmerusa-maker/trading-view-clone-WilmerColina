@@ -6,12 +6,6 @@ A full-stack stock market trading platform inspired by TradingView. Built with S
 
 ---
 
-## Live Demo
-
-> Coming soon — will be deployed on Railway (backend) + Vercel (frontend)
-
----
-
 ## Features
 
 - **User Authentication** — Register, Login, Logout with JWT-based security
