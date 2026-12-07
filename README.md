@@ -1,4 +1,4 @@
-# TradingView Clone
+# TradingView Clone — Wilmer Colina
 
 A full-stack stock market trading platform inspired by TradingView. Built with Spring Boot (backend) and React + Vite (frontend), featuring real-time price updates, interactive candlestick charts, portfolio management, watchlists, price alerts, and market news.
 
